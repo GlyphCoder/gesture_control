@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────────
+#  Gesture Volume & Brightness Controller — Python dependencies
+# ─────────────────────────────────────────────────────────────────
+
+# Core vision & ML
+mediapipe>=0.10.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Brightness control (all platforms)
+screen-brightness-control>=0.22.0
+
+# ── Windows only ──────────────────────────────────────────────────
+# Uncomment (or install separately) if you are on Windows:
+#
+# pycaw>=20181226
+# comtypes>=1.2.0
+#
+# Install command on Windows:
+#   pip install pycaw comtypes
+
+# ── Linux only ───────────────────────────────────────────────────
+# No extra pip packages needed; uses system 'amixer' or 'xrandr'.
+# Make sure alsa-utils is installed:
+#   sudo apt install alsa-utils
+#
+# For PulseAudio support, install:
+#   sudo apt install pulseaudio-utils
+
+# ── macOS only ───────────────────────────────────────────────────
+# No extra pip packages needed; uses built-in osascript.
